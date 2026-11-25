@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#0F7A4A</color>
+    <color name="deepGreen">#0B3D2A</color>
+    <color name="bright">#22A866</color>
+    <color name="gold">#F2C73D</color>
+    <color name="goldDeep">#E0A51C</color>
+    <color name="goldInk">#7A5F16</color>
+    <color name="bg">#F4FAF6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="tint">#EAF7EF</color>
+    <color name="text">#201E1D</color>
+    <color name="text2">#6B736D</color>
+    <color name="expense">#A33F22</color>
+    <color name="income">#0F7A4A</color>
+</resources>

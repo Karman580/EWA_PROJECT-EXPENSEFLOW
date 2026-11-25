@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Backup &amp; Restore"
+        android:textSize="24sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center"
+        android:layout_marginTop="12dp" android:background="@drawable/hero_bg" android:padding="24dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔐" android:textSize="40sp"/>
+        <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFF" android:textSize="20sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/last" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#CFEBDC"/>
+    </LinearLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BACKUP" android:layout_marginTop="20dp"
+        android:textColor="@color/goldInk" android:textStyle="bold" android:letterSpacing="0.1"/>
+    <TextView android:id="@+id/export" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:layout_marginTop="8dp"
+        android:background="@drawable/chip_bg" android:text="Export backup file\nSave all transactions and receipts as a single file" android:textSize="15sp"/>
+    <TextView android:id="@+id/restore" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:layout_marginTop="8dp"
+        android:background="@drawable/chip_bg" android:text="Restore from file\nReplace current data with a backup file" android:textSize="15sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="@color/text2"
+        android:text="Your data stays on this device — nothing is ever uploaded. Restoring replaces everything currently in the app."/>
+</LinearLayout>

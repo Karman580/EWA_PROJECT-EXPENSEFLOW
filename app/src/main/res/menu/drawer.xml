@@ -1,0 +1,7 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/d_analytics" android:title="✨  Advanced Analytics"/>
+    <item android:id="@+id/d_events" android:title="🗂  Events"/>
+    <item android:id="@+id/d_reports" android:title="📄  Reports"/>
+    <item android:id="@+id/d_export" android:title="⬇️  Export Data"/>
+    <item android:id="@+id/d_about" android:title="ℹ️  About"/>
+</menu>

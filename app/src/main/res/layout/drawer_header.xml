@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+    android:background="@drawable/drawer_head" android:padding="24dp" android:paddingTop="48dp">
+    <TextView android:layout_width="56dp" android:layout_height="56dp" android:text="👛" android:textSize="28sp" android:gravity="center"
+        android:background="@drawable/chip_bg"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:text="ExpenseFlow" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Track. Compare. Save." android:textColor="#CFEBDC" android:textSize="14sp"/>
+</LinearLayout>

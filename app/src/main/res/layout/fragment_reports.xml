@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg" android:padding="16dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Reports"
+        android:textSize="24sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+    <LinearLayout android:id="@+id/generate" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+        android:layout_marginTop="12dp" android:background="@drawable/hero_bg" android:padding="20dp" android:clickable="true" android:focusable="true">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Generate Report" android:textColor="#FFF" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Export your transactions as PDF or Excel" android:textColor="#CFEBDC"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:layout_marginTop="12dp">
+        <EditText android:id="@+id/search" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp" android:hint="Search reports"
+            android:background="@drawable/chip_bg" android:paddingHorizontal="16dp" android:singleLine="true"/>
+        <ImageButton android:id="@+id/sort" android:layout_width="46dp" android:layout_height="46dp" android:src="@drawable/ic_sort"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Sort"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <TextView android:id="@+id/empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center"
+            android:gravity="center" android:textColor="@color/text2" android:textSize="16sp"/>
+    </FrameLayout>
+</LinearLayout>

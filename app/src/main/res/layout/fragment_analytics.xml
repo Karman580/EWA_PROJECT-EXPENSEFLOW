@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <com.google.android.material.button.MaterialButtonToggleGroup android:id="@+id/period" android:layout_width="match_parent"
+            android:layout_height="wrap_content" app:singleSelection="true" app:selectionRequired="true" xmlns:app="http://schemas.android.com/apk/res-auto">
+            <Button android:id="@+id/pDay" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Days"/>
+            <Button android:id="@+id/pWeek" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Weeks"/>
+            <Button android:id="@+id/pMonth" style="?attr/materialButtonOutlinedStyle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Months"/>
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+        <TextView android:id="@+id/cmpTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:textStyle="bold" android:textSize="16sp" android:textColor="@color/deepGreen"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <Button android:id="@+id/first" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" vs " android:textStyle="bold"/>
+            <Button android:id="@+id/second" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" style="@style/Widget.Material3.Button.OutlinedButton"/>
+        </LinearLayout>
+        <TextView android:id="@+id/cmpCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+            android:padding="16dp" android:background="@drawable/hero_bg" android:textColor="#FFFFFF" android:textSize="15sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="What changed, category by category"
+            android:textStyle="bold" android:textColor="@color/deepGreen"/>
+        <LinearLayout android:id="@+id/movers" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Your money dashboard"
+            android:textSize="20sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+        <LinearLayout android:id="@+id/dash" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/H" android:text="Income vs Expense"/>
+            <com.expenseflow.clone.view.DonutView android:id="@+id/dIE" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/lIE" style="@style/Sub"/>
+            <TextView style="@style/H" android:text="By category, all time"/>
+            <com.expenseflow.clone.view.DonutView android:id="@+id/dCat" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/lCat" style="@style/Sub"/>
+            <TextView style="@style/H" android:text="Monthly spending trend (last 12 months)"/>
+            <com.expenseflow.clone.view.BarChartView android:id="@+id/dTrend" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView style="@style/H" android:text="Cumulative spend"/>
+            <com.expenseflow.clone.view.LineChartView android:id="@+id/dCum" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:gravity="center" android:padding="32dp" android:visibility="gone">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📈" android:textSize="48sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nothing to analyse yet" android:textStyle="bold" android:textSize="18sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add a few expenses and charts will appear here." android:textColor="@color/text2"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

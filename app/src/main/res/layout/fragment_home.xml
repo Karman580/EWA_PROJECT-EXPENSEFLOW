@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg" android:clipToPadding="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <ImageButton android:id="@+id/menu" android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/ic_menu"
+                android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Menu"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginStart="8dp">
+                <TextView android:id="@+id/greeting" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="22sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+                <TextView android:id="@+id/dateText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/text2"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:layout_marginTop="16dp" android:background="@drawable/hero_bg" android:padding="22dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TODAY'S SPENDING"
+                android:textColor="#CFEBDC" android:textSize="12sp" android:letterSpacing="0.12"/>
+            <TextView android:id="@+id/heroAmount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#FFFFFF" android:textSize="40sp" android:textStyle="bold" android:layout_marginTop="6dp"/>
+            <TextView android:id="@+id/heroDelta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#F7D75F" android:layout_marginTop="4dp"/>
+            <TextView android:id="@+id/balance" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#CFEBDC" android:layout_marginTop="10dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:layout_marginEnd="6dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This Week" android:textColor="@color/text2"/>
+                    <TextView android:id="@+id/weekAmount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="20sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:layout_marginStart="6dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This Month" android:textColor="@color/text2"/>
+                    <TextView android:id="@+id/monthAmount" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="20sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Spending by category (this month)"
+                    android:textStyle="bold" android:textColor="@color/text"/>
+                <com.expenseflow.clone.view.DonutView android:id="@+id/pie" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:id="@+id/legend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text2"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView style="@style/Card" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="This week, Mon–Sun"
+                    android:textStyle="bold" android:textColor="@color/text"/>
+                <com.expenseflow.clone.view.BarChartView android:id="@+id/bars" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <TextView android:id="@+id/hiLo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text2"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView android:id="@+id/analyticsCta" style="@style/Card" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="12dp" android:clickable="true" android:focusable="true"
+            app:cardBackgroundColor="@color/deepGreen">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="18dp" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Advanced Analytics"
+                        android:textColor="#FFFFFF" android:textStyle="bold" android:textSize="17sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Compare any two days, weeks or months"
+                        android:textColor="#CFEBDC"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="→" android:textColor="#F2C73D" android:textSize="24sp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:gravity="center_vertical">
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="Recent Transactions"
+                android:textSize="18sp" android:textStyle="bold" android:textColor="@color/deepGreen"/>
+            <TextView android:id="@+id/seeAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="See All"
+                android:textColor="@color/primary" android:textStyle="bold" android:padding="8dp"/>
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/recent" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"/>
+        <LinearLayout android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"
+            android:gravity="center" android:padding="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🪙" android:textSize="48sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="No expenses yet" android:textStyle="bold" android:textSize="18sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap + to add your first expense." android:textColor="@color/text2"/>
+            <Button android:id="@+id/emptyAdd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Add Transaction"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

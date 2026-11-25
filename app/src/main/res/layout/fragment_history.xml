@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/bg">
+    <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="History"
+        android:textSize="24sp" android:textStyle="bold" android:textColor="@color/deepGreen" android:padding="16dp" android:paddingBottom="0dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:padding="12dp">
+        <EditText android:id="@+id/search" android:layout_width="0dp" android:layout_weight="1" android:layout_height="46dp"
+            android:hint="Search category, note, amount…" android:background="@drawable/chip_bg" android:paddingHorizontal="16dp"
+            android:singleLine="true" android:textSize="14sp" android:imeOptions="actionSearch"/>
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageButton android:id="@+id/filterBtn" android:layout_width="46dp" android:layout_height="46dp" android:src="@drawable/ic_filter"
+                android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Filter"/>
+            <TextView android:id="@+id/badge" android:layout_width="18dp" android:layout_height="18dp" android:layout_gravity="top|end"
+                android:gravity="center" android:textSize="11sp" android:textColor="#FFF" android:background="@drawable/gold_btn" android:visibility="gone"/>
+        </FrameLayout>
+        <ImageButton android:id="@+id/sortBtn" android:layout_width="46dp" android:layout_height="46dp" android:src="@drawable/ic_sort"
+            android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Sort"/>
+    </LinearLayout>
+    <HorizontalScrollView android:id="@+id/chipScroll" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none" android:visibility="gone">
+        <LinearLayout android:id="@+id/chips" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:paddingHorizontal="12dp"/>
+    </HorizontalScrollView>
+    <TextView android:id="@+id/totals" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_margin="12dp" android:padding="14dp" android:background="@drawable/chip_sel" android:textColor="@color/deepGreen"
+        android:textStyle="bold"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipToPadding="false" android:paddingBottom="16dp"/>
+        <LinearLayout android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="center"
+            android:orientation="vertical" android:gravity="center" android:padding="24dp" android:visibility="gone">
+            <TextView android:id="@+id/emptyIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="48sp"/>
+            <TextView android:id="@+id/emptyTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textStyle="bold" android:textSize="18sp"/>
+            <TextView android:id="@+id/emptyMsg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text2" android:gravity="center"/>
+            <Button android:id="@+id/clearAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Clear filters"/>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
